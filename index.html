@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>projet html</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Barre de navigation -->
+     <nav>
+        <ul>
+            <strong>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#apropos">A propos</a></li>
+            <li><a href="#travail">Travail</a></li>
+            <li><a href="#Cv">CV</a></li>
+            <li><a href="#contact">Contact</a></li>
+            </strong>
+        </ul>
+     </nav>
+     <header>
+        <!-- Section a propos -->
+         <section id="A propos">
+            <h2 style="color: black; text-align: center;">Bienvenue à L'univers Suuda</h2>
+            <form>
+                <label for="slogan">Proposez un slogan ou une idée&nbsp;:</label><br>
+                <input type="text" id="slogan" name="slogan" placeholder="Votre slogan ou idée"><br><br>
+                <input type="submit" value="Envoyer">
+            </form>
+            <video src="video/vid1.mp4" autoplay muted loop controls width="200">
+                Votre navigateur ne supporte pas la vidéo.
+            </video>
+            <audio src="audio/creative-portfolio-398375.mp3" controls autoplay loop muted></audio>
+         </section>
+         <!-- Section travail -->
+          <section id="travail">
+                        <h2 style="color: black;">Demande de service</h2>
+                        <img src="images/img1.jpg" alt="photo" width="200" height="200">
+                        <p>Je lance mon commerce de cosmétiques en ligne avec foi et passion.</p>
+                        <form>
+                            <label for="nom">Nom :</label><br>
+                            <input type="text" id="nom" name="nom" placeholder="Votre nom"><br><br>
+                            <label for="email">Email :</label><br>
+                            <input type="email" id="email" name="email" placeholder="Votre email"><br><br>
+                            <label for="service">Service souhaité :</label><br>
+                            <select id="service" name="service">
+                                <option value="Conseil">Conseil et accompagnement professionnel</option>
+                                <option value="Formation">Formation et développement de compétences</option>
+                                <option value="Organisation">Organisation d'événements et séminaires</option>
+                                <option value="Solutions">Solutions personnalisées pour entreprises et particuliers</option>
+                            </select><br><br>
+                            <label for="message">Message :</label><br>
+                            <textarea id="message" name="message" rows="4" cols="40" placeholder="Décrivez votre besoin..."></textarea><br><br>
+                            <input type="submit" value="Envoyer">
+                        </form>
+                    </section>
+            <!-- Section CV -->
+                    <section id="Cv">
+                        <h2>Formulaire CV</h2>
+                        <img src="images/img2.jpg" alt="photo" width="200" height="200">
+                        <p>Passionné(e) par les produits cosmétiques, vous êtes motivé(e) à rejoindre une équipe dynamique pour apprendre, évoluer et contribuer activement au succès de votre marque.</p>
+                        <form class="Formulaire">
+                            <label for="formation">Formation :</label><br>
+                            <input type="text" id="formation" name="formation" placeholder="Votre formation" class="Katy"><br><br>
+                            <label for="experience">Expérience :</label><br>
+                            <input type="text" id="experience" name="experience" placeholder="Votre expérience" class="Katy"><br><br>
+                            <label for="competences">Compétences :</label><br>
+                            <input type="text" id="competences" name="competences" placeholder="Vos compétences" class="Katy"><br><br>
+                            <label for="langues">Langues :</label><br>
+                            <input type="text" id="langues" name="langues" placeholder="Vos langues" class="Katy"><br><br>
+                            <input type="submit" value="Envoyer" class="Katy">
+                        </form>
+                    </section>
+            <!-- Section contact -->
+                    <section id="contact">
+                        <h2>Contactez-nous</h2>
+                        <p class="description">Pour en savoir plus sur nos services, n'hésitez pas à nous contacter.</p>
+                        <form>
+                            <label for="nom">Nom :</label><br>
+                            <input type="text" id="nom" name="nom" placeholder="Votre nom"><br><br>
+                            <label for="email">Email :</label><br>
+                            <input type="email" id="email" name="email" placeholder="Votre email"><br><br>
+                            <label for="message">Message :</label><br>
+                            <textarea id="message" name="message" rows="4" cols="40" placeholder="Votre message..."></textarea><br><br>
+                            <input type="submit" value="Envoyer">
+                        </form>
+                        <section>
+                            <!-- Pied de page -->
+                             <footer>
+                                <p>&copy;William 2025 Development. Tous droits réservé</p>
+                             </footer>
+                        </section>
+     </header>
+     
+    
+</body>
+</html>
